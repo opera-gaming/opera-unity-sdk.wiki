@@ -1,6 +1,6 @@
 You may target the package to sandbox environment. To do this, go through the following steps:
 1. Download this file: [ServerSettings.txt](https://github.com/user-attachments/files/16675950/ServerSettings.txt).
-2. Change the extension of the file: rename it to ServerSettings.asset.
+2. Change the extension of the file: rename it to "ServerSettings.asset".
 3. Open the project in Unity, create the folder "Resources" (read "Notes" section to know where) and copy the settings file into that folder.
 
 ![334807407-03da570d-7fca-475e-a3dc-9a24fd2e4225](https://github.com/user-attachments/assets/032e39ac-2a4b-4d8d-8b80-88c314fff5e8)
