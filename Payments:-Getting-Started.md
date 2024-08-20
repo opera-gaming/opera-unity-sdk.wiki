@@ -62,4 +62,4 @@ public sealed class PaymentsManager
 }
 ```
 
-Refer to [GxGames API](https://github.com/opera-gaming/opera-unity-sdk/wiki/GxGames-API) for the detailed explanations of the API.
+Refer to [GxGames API](https://generated-docs.gx.games/unity/) for the detailed explanations of the API.
