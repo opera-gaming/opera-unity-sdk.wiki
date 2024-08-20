@@ -63,7 +63,7 @@ private void SubmitScore()
     // A new score. It's just constant in this example for simplicity.
     var newScore = 777;
 
-    GxGames.ChallengeSubmitScore(newScore);
+    GxGames.ChallengeSubmitScore(newScore, null);
 }
 ```
 
@@ -151,10 +151,10 @@ public void SubmitScoreOnLevelCompleted()
     switch (activeChallengeId)
     {
         case FASTEST_CHALLENGE_ID:
-            GxGames.ChallengeSubmitScore(GetTime());
+            GxGames.ChallengeSubmitScore(GetTime(), null);
             break;
         case HIGHEST_POINTS_CHALLENGE_ID:
-            GxGames.ChallengeSubmitScore(GetPoints());
+            GxGames.ChallengeSubmitScore(GetPoints(), null);
             break;
     }
 }
