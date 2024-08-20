@@ -1,13 +1,11 @@
-You may target the package to other environments. To do this, go through the following steps:
-1. Go to the folder [dev-only/api-configs](https://github.com/opera-gaming/opera-unity-sdk/tree/main/dev-only/api-configs).
-2. Find the settings file for the needed environment. For example, if you need to target the SDK to `stage`, take the file `ServerSettings_stage.asset`.
+You may target the package to sandbox environment. To do this, go through the following steps:
+1. Download this file: [ServerSettings.txt](https://github.com/user-attachments/files/16675950/ServerSettings.txt).
+2. Change the extension of the file: rename it to ServerSettings.asset.
 3. Open the project in Unity, create the folder "Resources" (read "Notes" section to know where) and copy the settings file into that folder.
 
-4. Rename the file into "ServerSettings".
+![334807407-03da570d-7fca-475e-a3dc-9a24fd2e4225](https://github.com/user-attachments/assets/032e39ac-2a4b-4d8d-8b80-88c314fff5e8)
 
-![image](https://github.com/opera-gaming/opera-unity-sdk/assets/93122583/03da570d-7fca-475e-a3dc-9a24fd2e4225)
-
-5. Restart Unity to apply the new settings.
+4. Restart Unity to apply the new settings.
 
 To go back to the default settings, remove the "Resources" folder and restart Unity.
 
