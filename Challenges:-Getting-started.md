@@ -119,12 +119,12 @@ You may want to send different values depending on the active challenge. Assume 
 * **Highest Points**. The winner is the one who earns the most points.
 So we need to detect the active challenge and send either time or points depending on its ID.
 
-Let's add two constants to the node script:
+Let's add two constants to the component script:
 
 ```csharp
 // Replace "..." with the actual IDs of the challenges.
-const string FASTEST_CHALLENGE_ID = "..."
-const string HIGHEST_POINTS_CHALLENGE_ID = "..."
+const string FASTEST_CHALLENGE_ID = "...";
+const string HIGHEST_POINTS_CHALLENGE_ID = "...";
 ```
 
 Now we need two functions to extract the necessary data. The first one extracts the time spent by the player. The second one extracts the points earned by him/her. The body of the functions is very game-specific so it's omitted:
@@ -156,7 +156,6 @@ public void SubmitScoreOnLevelCompleted()
         case HIGHEST_POINTS_CHALLENGE_ID:
             GxGames.ChallengeSubmitScore(GetPoints());
             break;
-        }
     }
 }
 ```
