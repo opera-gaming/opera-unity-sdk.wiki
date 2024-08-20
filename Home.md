@@ -6,11 +6,11 @@ The plugin uses Game Maker API. It means that after registering a game you need 
 
 Open your project. Go to Window -> Package Manager. In the package manager window, press the "+" button in the top left corner. Select the option "Add package from git URL":
 
-![image](https://github.com/opera-gaming/opera-unity-sdk/assets/93122583/47c63061-dfed-45b9-91bd-321b2e24aad4)
+![278681116-47c63061-dfed-45b9-91bd-321b2e24aad4](https://github.com/user-attachments/assets/d4c6e3be-d798-4141-aa10-e370131c8c07)
 
 Enter the following URL in the text box: https://github.com/opera-gaming/opera-unity-sdk.git?path=/Packages/com.opera.gx. Click Add. This is a link to the private repository. So you'll be prompted to authorize. It depends on the operational system you use (to be honest, I don't remember how I did this but I may reset the settings, try again and add the steps to the instruction if it's necessary:).
 
-![image](https://github.com/opera-gaming/opera-unity-sdk/assets/93122583/63f179cb-c2ef-446f-8123-d2e1f65cda4e)
+![278686181-63f179cb-c2ef-446f-8123-d2e1f65cda4e](https://github.com/user-attachments/assets/3d03f731-dbc7-4973-a941-c235bfe061ce)
 
 After the plugin is installed you should see it in the list of the packages.
 
@@ -18,13 +18,13 @@ After the plugin is installed you should see it in the list of the packages.
 
 Go to Edit -> Project Settings. Navigate to GX.Games options in the side panel:
 
-![image](https://github.com/opera-gaming/opera-unity-sdk/assets/93122583/56c841e5-09c8-44b9-86c7-4f5f47e0d913)
+![278682292-56c841e5-09c8-44b9-86c7-4f5f47e0d913](https://github.com/user-attachments/assets/b45be410-a4b3-4b65-8514-f90d9d7200a5)
 
 Click the buttons "Copy the WebGL template..." and "Set Recommended Settings". The custom template is needed to suppress the most of the browser hotkeys when the play area of the web page is focused. The recommended settings change the compressing mode and set our custom template to be used for building the game.
 
 Click the "Update" button near the label "You are not authorized" to get all the info from the cloud. It will fetch all the data from the cloud. After this step you'll be able to select the studio which will own your game:
 
-![image](https://github.com/opera-gaming/opera-unity-sdk/assets/93122583/2dca1f12-97e9-4b70-b541-37b8e5a69303)
+![278685085-2dca1f12-97e9-4b70-b541-37b8e5a69303](https://github.com/user-attachments/assets/51848e35-95ed-477f-b582-9cb3f46d2d5a)
 
 Enter the name of the game.
 
@@ -34,11 +34,11 @@ Press "Build && Upload". You will be notified whether the uploading was successf
 
 The process is similar. But before exporting the project you need to select it from the "Select Game" dropdown list:
 
-![image](https://github.com/opera-gaming/opera-unity-sdk/assets/93122583/28f66f06-09af-4844-9089-ba0d210af99d)
+![278685591-28f66f06-09af-4844-9089-ba0d210af99d](https://github.com/user-attachments/assets/5b4b0931-3bc9-4eb9-92a5-864d7bfc70f7)
 
 Note that the most of the settings will be blocked. It is not allowed to change the game's parameters from the game editor (e.g., name, group etc). But it may be done in the browser. You can click "Edit game on Opera" to go to the game's settings page:
 
-![image](https://github.com/opera-gaming/opera-unity-sdk/assets/93122583/c859bd27-5d1a-4c2a-811d-dc88d68e3a30)
+![278685788-c859bd27-5d1a-4c2a-811d-dc88d68e3a30](https://github.com/user-attachments/assets/53faf9c7-01c2-44f1-9b32-dd57444ed0ce)
 
 # Known issues
 ## Browser hotkeys suppressing
