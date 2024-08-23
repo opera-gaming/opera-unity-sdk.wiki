@@ -51,7 +51,7 @@ Without this step, the function `GenerateDataPath` will return an empty string b
 
 On Dev Portal, go into your game's page. Take the game ID from the address bar:
 
-![347386220-59e62e1b-1250-4ad9-a5bb-02a6b504e318 (1)](https://github.com/user-attachments/assets/92d092cf-1d0f-4bad-b804-e6caed81b0b8)
+![359393790-92d092cf-1d0f-4bad-b804-e6caed81b0b8](https://github.com/user-attachments/assets/bf168414-b734-4336-a1a6-c0bf56902fe9)
 
 Go to Unity and run your game on localhost. Open the link in the browser. You need to add the following text at the end of this link:
 
