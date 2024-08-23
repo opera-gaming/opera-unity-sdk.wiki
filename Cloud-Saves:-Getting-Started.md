@@ -66,7 +66,7 @@ Then you should reopen the resulting URL.
 
 Now you may go to the developer tools of your browser. Open IndexedDB. Make sure that the files are saved to the correct paths according to the GX.Games format described in the beginning of this article.
 
-![347402595-d3e32c8b-e910-4c9f-b30d-41a7d2871994 (1)](https://github.com/user-attachments/assets/c4be6da4-9891-42e4-b77f-d3ddaa876205)
+![359394138-c4be6da4-9891-42e4-b77f-d3ddaa876205](https://github.com/user-attachments/assets/4992e9ef-6d77-4fe6-82a0-1067cb4bdac8)
 
 # Cloud Saves on GX.Games
 
