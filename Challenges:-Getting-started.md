@@ -19,7 +19,7 @@ To test your challenges locally, you’re going to need the “query parameters�
 
 On Dev Portal, go into your challenge’s details and activate your “private challenge page”. This will show "query parameters" with a copy icon next to it. You can click to copy the challenge parameters to your clipboard.
 
-![347360679-04bfe039-2e26-48b7-8381-4e80f7cb3972 (1)](https://github.com/user-attachments/assets/a162cc22-7aad-47b6-acd9-7c7e87e7f639)
+![359392021-a162cc22-7aad-47b6-acd9-7c7e87e7f639](https://github.com/user-attachments/assets/f5184ec7-fef7-4e2c-bac7-364626fbe692)
 
 The copied text will be similar to this:
 
