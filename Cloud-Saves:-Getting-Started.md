@@ -60,7 +60,7 @@ Go to Unity and run your game on localhost. Open the link in the browser. You ne
 ```
 `<game ID>` should be replaced with the ID you have just copied from the Dev Portal. The address bar should look like this:
 
-![359393790-92d092cf-1d0f-4bad-b804-e6caed81b0b8](https://github.com/user-attachments/assets/766ca75b-196e-413d-afde-0c8f91b026e6)
+![359387179-acdd8a91-84f1-4c6f-86ce-9cd2d5f1e7bc](https://github.com/user-attachments/assets/2eeaa8ec-bd52-413d-8c5a-6ddcf061eafe)
 
 Then you should reopen the resulting URL.
 
