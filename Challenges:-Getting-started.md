@@ -35,7 +35,7 @@ Go to Unity and build your game for WebGL, then run it on `localhost`. Open the 
 
 Your final URL will look something like this:
 
-![347362139-fbed4333-db69-40e3-9f3a-f022630c5961 (1)](https://github.com/user-attachments/assets/e6052d5f-27c7-4c60-a99e-f29f3a7a4598)
+![359392206-e6052d5f-27c7-4c60-a99e-f29f3a7a4598](https://github.com/user-attachments/assets/ae852190-8dda-45c3-bdcf-128f998fea08)
 
 When the game starts, it will now detect the challenge ID given in the URL and print the challenge ID in the browser console of the developer tools.
 
