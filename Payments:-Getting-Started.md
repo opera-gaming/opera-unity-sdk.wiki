@@ -53,11 +53,11 @@ public sealed class PaymentsManager
 
                 return;
             }
-        });
 
-        // Triggering the flow to check the full version - this is the only reliable way
-        // to check whether the payment was successful or not.
-        CheckFullVersion();
+            // Triggering the flow to check the full version - this is the only reliable way
+            // to check whether the payment was successful or not.
+            CheckFullVersion();
+        });
     }
 }
 ```
