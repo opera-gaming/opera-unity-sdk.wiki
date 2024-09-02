@@ -8,7 +8,11 @@ Open your project. Go to Window -> Package Manager. In the package manager windo
 
 ![278681116-47c63061-dfed-45b9-91bd-321b2e24aad4](https://github.com/user-attachments/assets/d4c6e3be-d798-4141-aa10-e370131c8c07)
 
-Enter the following URL in the text box: https://github.com/opera-gaming/opera-unity-sdk.git?path=/Packages/com.opera.gx. Click Add. This is a link to the private repository. So you'll be prompted to authorize. It depends on the operational system you use (to be honest, I don't remember how I did this but I may reset the settings, try again and add the steps to the instruction if it's necessary:).
+Enter the following URL in the text box: 
+```
+https://github.com/opera-gaming/opera-unity-sdk.git?path=/Packages/com.opera.gx
+```
+Click Add. This is a link to the private repository. So you'll be prompted to authorize. It depends on the operational system you use (to be honest, I don't remember how I did this but I may reset the settings, try again and add the steps to the instruction if it's necessary:).
 
 ![278686181-63f179cb-c2ef-446f-8123-d2e1f65cda4e](https://github.com/user-attachments/assets/3d03f731-dbc7-4973-a941-c235bfe061ce)
 
