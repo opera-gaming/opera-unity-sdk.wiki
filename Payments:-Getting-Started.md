@@ -13,7 +13,7 @@ Here is the simple usage example. Assume that the game has a demo version with t
 public sealed class PaymentsManager
 {
     // The ID of the item to purchase. You should get this value from Dev Portal.
-    const ITEM_ID = "aosuhaoeucr-aoreuhaoleuhaou-aocruh"    
+    const string ITEM_ID = "aosuhaoeucr-aoreuhaoleuhaou-aocruh"    
 
     // The last locations are available only in the paid version:
     private bool isLastLocationsAvailable = false
