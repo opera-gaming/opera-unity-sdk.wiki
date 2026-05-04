@@ -1,11 +1,13 @@
 You may target the package to sandbox environment. To do this, go through the following steps:
-1. Download this file: https://github.com/opera-gaming/opera-unity-sdk/blob/release/main/api-configs/ServerSettings_sandbox.asset. Rename it to `ServerSettings.asset`
+1. Download this file: https://github.com/opera-gaming/opera-unity-sdk/blob/release/main/api-configs/ServerSettings_sandbox.asset.
 
 2. Open the project in Unity, create the folder "Resources" (read "Notes" section to know where) and copy the settings file into that folder.
 
+3. Rename the file to `ServerSettings` inside Unity.
+
 ![334807407-03da570d-7fca-475e-a3dc-9a24fd2e4225](https://github.com/user-attachments/assets/032e39ac-2a4b-4d8d-8b80-88c314fff5e8)
 
-3. Restart Unity to apply the new settings.
+4. Restart Unity to apply the new settings.
 
 To go back to the default settings, remove the "Resources" folder and restart Unity.
 
