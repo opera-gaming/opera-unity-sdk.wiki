@@ -1,5 +1,9 @@
 This repository contains the code for the plugin which allows to register games on GX.Games and upload them. It also contains some simple game code for testing the plugin.
 
+# Prerequisites
+
+The Unity Editor must have the WebGL module installed.
+
 # Installation
 
 Open your project. Go to Window -> Package Manager. In the package manager window, press the "+" button in the top left corner. Select the option "Add package from git URL":
