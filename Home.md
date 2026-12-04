@@ -2,6 +2,8 @@ This repository contains the code for the plugin which allows to register games 
 
 # Prerequisites
 
+A [Git client](https://git-scm.com/) should be installed on your PC. Make sure it is added to the system PATH (this is usually done by default).
+
 The Unity Editor must have the WebGL module installed. The easiest way to check this is to navigate to File > Build Settings in the Unity menu. In the Platform panel, select WebGL. If the module is missing, press "Install with Unity Hub" and follow the further instructions.
 
 <img width="650" height="639" alt="image" src="https://github.com/user-attachments/assets/82d0ebc3-1636-40d0-9c1f-69a0756fcb63" />
